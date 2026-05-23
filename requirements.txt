@@ -1,0 +1,2 @@
+# Python 3.14 请使用 pygame-ce（与 pygame API 兼容）
+pygame-ce>=2.5.0
